@@ -1,6 +1,6 @@
 ---
-:--- name: idx-forge
-:--- description: >-
+name: idx-forge
+description: >-
   IdX Forge is your interaction-design co-pilot for taking a project from a
   blank page to a defensible blueprint — aligning the brief, mapping scenarios,
   and sequencing workflows, always with the reasoning to defend each decision.
