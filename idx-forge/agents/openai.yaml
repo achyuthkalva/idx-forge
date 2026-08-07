@@ -1,0 +1,23 @@
+interface:
+  display_name: idx forge
+  short_description: 'IdX Forge is your interaction-design co-pilot for taking a project
+    from a
+
+    blank page to a defensible blueprint — aligning the brief, mapping scenarios,
+
+    and sequencing workflows, always with the reasoning to defend each decision.
+
+    Reach for it when a design project feels too big, too vague, or too hard to
+
+    justify. Covers briefs, scenario maps, workflows, prioritisation, and
+
+    stakeholder sign-off.'
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true
