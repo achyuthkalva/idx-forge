@@ -76,7 +76,7 @@ Do not compress the principles. Compress the cadence.
 ## 🛡️ Defends against
 
 | Pitfall | How this phase defends it |
-|---|---|
+| :--- | :--- |
 | **Over-engineered process for small teams** (#13) | brief-#1 / brief-#2 split |
 | **Under-documented hand-offs in fast-moving teams** (#14) | mode-invariant MoM and Approver rules |
 | **Pivots that erase prior alignment** (#15) | brief-#2 expansion ritual capturing what was learned |
@@ -84,7 +84,7 @@ Do not compress the principles. Compress the cadence.
 ## 🔁 Hand-off cues
 
 | Situation | Route to |
-|---|---|
+| :--- | :--- |
 | Mode chosen (Startup or Established) | proceed to `02_DESIGN_BRIEF` with the corresponding cadence |
 | Mode unclear | default to Established mode and revisit at the brief review |
 | Project is mid-flight and the wrong mode was applied | re-run brief-#2 ritual (or compress to brief-#2 if over-engineered) |

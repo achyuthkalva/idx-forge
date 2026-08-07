@@ -13,7 +13,7 @@ By the time you finish a workflow (`04`), you have mapped what the user *does* a
 ## 📐 Scaffolding
 
 | Field | Detail |
-|---|---|
+| :--- | :--- |
 | 📥 Inputs | a staged workflow with its inline DPs / DOs / RQs from `04_WORKFLOWS` · the consolidated scenario it was built from (`03`) |
 | 📤 Output | a prioritised set of DPs (HMW) and DOs (What If), each tied to a stage and a user/business goal |
 | ✅ Entry criteria | a workflow exists with at least one DP or DO captured beneath a stage |
@@ -39,7 +39,7 @@ An unknown that must be investigated before a DP/DO can be resolved (owned by `0
 - *Example:* "What is the minimum information required from the patient to perform the diagnosis?"
 
 | Tag | Name | Shape | Owns the definition |
-|---|---|---|---|
+| :--- | :--- | :--- | :--- |
 | **DP** | Design Problem | "How Might We…" (HMW) | `04` inline · `05` standalone |
 | **DO** | Design Opportunity | "What If…" | `04` inline · `05` standalone |
 | **RQ** | Research Question | an unknown to investigate | `04_WORKFLOWS` |
@@ -63,14 +63,14 @@ When a query routes to any of the three above: state it is parked for v2.0, cite
 See `10_DEFENCE_PITFALLS` for the full list. This phase specifically defends against:
 
 | Pitfall | How this phase defends it |
-|---|---|
+| :--- | :--- |
 | **Designs that satisfy but don't delight** | the DP/DO core reframes flow gaps into innovation prompts (primary defence; the emotional dimension deepens with Design Outcome in v2.0) |
 | **Generic patterns copied from popular apps** | DOs ("What If…") push past the obvious baseline toward something tailored to *this* scenario |
 
 ## 🔁 Hand-off cues
 
 | Situation | Route to |
-|---|---|
+| :--- | :--- |
 | DPs/DOs prioritised | UI ideation (out of this chassis's scope) |
 | A DP/DO reveals an unstable flow | return to `04_WORKFLOWS` |
 | Need the emotional / strategic impact framing | parked **Design Outcome** (v2.0 — apply the deferral protocol) |

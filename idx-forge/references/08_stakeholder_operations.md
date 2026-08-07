@@ -63,7 +63,7 @@ When presenting design work to stakeholders:
 ## 🛡️ Defends against
 
 | Pitfall | How this phase defends it |
-|---|---|
+| :--- | :--- |
 | **Stakeholder drift** (#4) | the four-roles model and the one-Approver rule |
 | **Meetings that don't close** (#11) | the four-beat meeting-close ritual |
 | **Sign-off ambiguity** (#12) | the synchronous + asynchronous two-layer ritual |
@@ -72,7 +72,7 @@ When presenting design work to stakeholders:
 ## 🔁 Hand-off cues
 
 | Situation | Route to |
-|---|---|
+| :--- | :--- |
 | Approver named and brief signed off | `02_DESIGN_BRIEF` (or `03_SCENARIO_MAP` if brief is complete) |
 | Meeting closed and decisions captured | send MoM, then proceed to the next phase file |
 | Escalation needed | the Driver flags to the project's senior owner; do not absorb the conflict silently |

@@ -17,7 +17,7 @@ The restaurant analogy below makes the core mindset concrete: there is no single
 ## 📐 Scaffolding
 
 | Field | Detail |
-|---|---|
+| :--- | :--- |
 | 📥 Inputs | a prioritised + consolidated scenario from `03_SCENARIO_MAP` · the brief's User/Business goals from `02_DESIGN_BRIEF` |
 | 📤 Output | a staged workflow with User + Business goals, numbered screens/stages, CTA connections, screen goals + descriptions, error states, a pros/cons critique, an effort-metrics snapshot, and embedded DPs / DOs / RQs |
 | ✅ Entry criteria | at least one consolidated scenario exists and is prioritised |
@@ -51,7 +51,7 @@ For every stage, document its purpose and what happens.
 - **The anti-pattern rule (load-bearing):** descriptions must **not** name UI specs (colour, height) or UI patterns (header, checkbox, input field). Describe the *intent*, leave the *form* to the UI phase — this keeps the workflow "light on the mind".
 
 | ❌ Incorrect (names UI) | ✅ Correct (names intent) |
-|---|---|
+| :--- | :--- |
 | "Two input fields with a border and a logo on top" | "User can enter their credentials like email ID and password" |
 
 ### Step 5 — Identify error states
@@ -67,7 +67,7 @@ Evaluate the flow by writing its pros and cons.
 A gold-standard workflow embeds three kinds of question **directly beneath the relevant stage**, to feed later UI ideation. (The standalone DPs & DOs phase, `05`, is now **partially live** — its DP/DO core is sourced from here; Design Outcome and reframing remain its parked v2.0 frontier.)
 
 | Tag | Name | Shape | Example |
-|---|---|---|---|
+| :--- | :--- | :--- | :--- |
 | **DP** | Design Problem | "How Might We…" (HMW) | *"HMW help the patient quickly find a doctor when they have no idea what the health issue is?"* |
 | **DO** | Design Opportunity | "What If…" | *"What if the patient can plan multiple bookings at once?"* |
 | **RQ** | Research Question | an unknown to investigate | *"What is the minimum information required from the patient to perform the diagnosis?"* |
@@ -97,7 +97,7 @@ There is **no single correct workflow** — context decides:
 **The flow (each connection fires from a named CTA):**
 
 | Stage | CTA clicked → |
-|---|---|
+| :--- | :--- |
 | `1.0` Homepage | *"Check my symptoms"* |
 | `2.0` Symptom checker | *"Next"* |
 | `3.0` Symptom results | *"Choose this"* |
@@ -114,7 +114,7 @@ There is **no single correct workflow** — context decides:
 See `10_DEFENCE_PITFALLS` for the full list. This phase specifically defends against:
 
 | Pitfall | How this phase defends it |
-|---|---|
+| :--- | :--- |
 | **Effort estimated by screen count, not complexity** (#7) | typed numbering (Unique vs Subscreen) + the hours band + the effort snapshot |
 | **Static screens presented in place of interaction models** | mapping function-first and connecting via CTAs (full defence shared with `06`, parked) |
 | **Generic rationales** (#3) | the scenario-specific pros/cons critique |
@@ -122,7 +122,7 @@ See `10_DEFENCE_PITFALLS` for the full list. This phase specifically defends aga
 ## 🔁 Hand-off cues
 
 | Situation | Route to |
-|---|---|
+| :--- | :--- |
 | Workflow built and effort counted | UI / visual design (out of this chassis's scope) |
 | Workflow keeps changing shape | the consolidated scenario was unstable; return to `03_SCENARIO_MAP` |
 | Critique exposed a reframing opportunity | `05_DPs_AND_DOs` (🟡 Partially Live; DP/DO core captured inline here, reframing engine parked for v2.0) |

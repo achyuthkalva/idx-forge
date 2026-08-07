@@ -23,7 +23,7 @@ The **root causes** behind every symptom:
 Each framework gets exactly one file. Each file produces exactly one named artefact.
 
 | # | Phase | Framework | Artefact | File | Version |
-|---|---|---|---|---|---|
+| :--- | :--- | :--- | :--- | :--- | :--- |
 | 1 | Align | Design Brief (BG-POSSTAL) | Signed-off brief | `02` | ✅ Live |
 | 2 | Cover + innovate | Scenario Map | Prioritised + consolidated scenario list | `03` | ✅ Live |
 | 3 | Sequence + estimate | Workflows | Staged flow with effort estimates and screen descriptions | `04` | ✅ Live |
@@ -55,7 +55,7 @@ Every design choice must be translatable into a business outcome (users · reven
 ## 🔁 Hand-off cues
 
 | Situation | Route to |
-|---|---|
+| :--- | :--- |
 | Starting a new project | `02_DESIGN_BRIEF` |
 | Already have a brief | `03_SCENARIO_MAP` |
 | Need to understand which pitfalls each phase defends | `10_DEFENCE_PITFALLS` |

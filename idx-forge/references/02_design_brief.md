@@ -17,7 +17,7 @@ On a real project the brief earns its place by doing six jobs:
 **The cake-baking analogy.** Imagine baking your brother's birthday cake without asking anything first — you make extra shop trips, buy the wrong things, blow the budget, miss the party, or bake a cake he can't eat. Asking the *gathering questions* first — why, who for, likes and allergies, ingredients, quantity, budget, deadline — *is* the brief. The brief is simply those questions, asked before you start instead of discovered the hard way. Those same questions map straight onto the framework:
 
 | Cake question | Brief component |
-|---|---|
+| :--- | :--- |
 | Why make it? | Background / Goal |
 | Who is it for? Any allergies? | Users / Problems |
 | What does "good" look like, cheaply? | Outcomes |
@@ -29,7 +29,7 @@ On a real project the brief earns its place by doing six jobs:
 ## 📐 Scaffolding
 
 | Field | Detail |
-|---|---|
+| :--- | :--- |
 | 📥 Inputs | project request · stakeholder list · known constraints · prior research (if any) |
 | 📤 Output | signed-off Design Brief covering all nine BG-POSSTAL components |
 | ✅ Entry criteria | a project is requested *and* you can name the approver |
@@ -64,7 +64,7 @@ BG-POSSTAL has no "U", yet the whole brief is built around its users. Name them 
 - *Where they come from:* primary research, audit analysis, stakeholder input, or business data — not invented at the desk.
 
 | Type | Formula | Example |
-|---|---|---|
+| :--- | :--- | :--- |
 | **User Problem** | `Pain + Cause + Activity` | "It takes extra effort **(Pain)** for patients to *manually* **(Cause)** inquire about services and find the right doctor **(Activity)**." |
 | **Business Problem** | `Pain (to the business) + Cause + Activity` (name the affected metric) | "Waiting times rise and consultations per day drop **(Pain)** because doctors spend consultation time asking for health background **(Cause)** during the visit **(Activity)**." Affected metric: consultations/day. |
 
@@ -74,7 +74,7 @@ BG-POSSTAL has no "U", yet the whole brief is built around its users. Name them 
 - *Formula:* `Outcome = Measurable + Approach`
 
 | Type | What it captures | Example |
-|---|---|---|
+| :--- | :--- | :--- |
 | **User Outcome** | what the user can now do, measurably, and how | "Effort to find a doctor drops by ~70% **(Measurable)** via a platform that shows real-time doctor info and availability **(Approach)**." |
 | **Business Outcome** | what shifts for the business, measurably, and how | "Doctors save ~60% of consultation prep time **(Measurable)** because patient history and pre-collected info arrive with the booking **(Approach)**." |
 
@@ -93,7 +93,7 @@ BG-POSSTAL has no "U", yet the whole brief is built around its users. Name them 
 ### S — Stakeholders (the four roles)
 
 | Role | Count | Owns / who |
-|---|---|---|
+| :--- | :--- | :--- |
 | **Driver** | 1 | owns delivery — usually the UX or Lead UX Designer; one driver keeps direction coherent |
 | **Approver** | exactly 1 | owns sign-off — multiple approvers cause conflicting directions and friction |
 | **Contributors** | many | give feedback / execute — interaction & visual designers, prototypers, SMEs and data modellers |
@@ -104,7 +104,7 @@ BG-POSSTAL has no "U", yet the whole brief is built around its users. Name them 
 ### T — Timelines
 
 | Element | Detail |
-|---|---|
+| :--- | :--- |
 | **What it is** | project start · brief sign-off date · phase milestones · target launch |
 | **Gold-standard sequence** | Design Definition → Define Design Briefs → Internal Review → Client Review → Implement Client Feedback. A clear sequence like this is a real differentiator — everyone knows what to expect and when. |
 | **Rule** | tie the timeline to the Approver's calendar, not the team's |
@@ -112,7 +112,7 @@ BG-POSSTAL has no "U", yet the whole brief is built around its users. Name them 
 ### A — Artifacts
 
 | Element | Detail |
-|---|---|
+| :--- | :--- |
 | **What it is** | the named deliverables this project will produce, each with a short description so nobody expects unpromised items |
 | **Examples** | the brief itself, persona cards, experience maps, app scenarios, paper/digital workflows, sketches, low-fidelity wireframes, high-fidelity wireframes |
 | **Rule** | list only artefacts you can defend producing within the timeline |
@@ -181,7 +181,7 @@ The clinic runs at 78% appointment-slot utilisation. Reception staff spend ~40% 
 ### P — Problems
 
 | Problem | Pain | Cause | Activity / Metric |
-|---|---|---|---|
+| :--- | :--- | :--- | :--- |
 | **User Problem 1** — Patients abandon the portal because rescheduling requires re-entering all appointment context | repeating information | no state continuity across sessions | rescheduling a missed appointment |
 | **User Problem 2** — First-time patients cannot book without calling because the portal hides specialist availability behind a generic "request appointment" form | invisible options | form-based intake | first-time booking |
 | **Business Problem 1** — Reception throughput is capped by phone-call duration | staff cannot attend to in-clinic patients during peak phone hours | — | metric: in-clinic wait time |
@@ -189,7 +189,7 @@ The clinic runs at 78% appointment-slot utilisation. Reception staff spend ~40% 
 ### O — Outcomes
 
 | Paired to | What changes | Measurable | Approach |
-|---|---|---|---|
+| :--- | :--- | :--- | :--- |
 | **User Problem 1** | Returning patients reschedule in ≤ 2 taps, with appointment context auto-loaded | reschedule completion rate ≥ 85% | session continuity + one-tap reschedule |
 | **User Problem 2** | First-time patients see specialist availability inside the booking flow itself | first-booking completion rate ≥ 70% | availability-first booking flow |
 | **Business Problem 1** | Reception phone-time drops from 40% to ≤ 20% of staff hours | phone-booking volume reduction ≥ 50% | self-service deflection |
@@ -202,7 +202,7 @@ The clinic runs at 78% appointment-slot utilisation. Reception staff spend ~40% 
 ### S — Stakeholders
 
 | Role | Who |
-|---|---|
+| :--- | :--- |
 | **Driver** | Head of Patient Experience |
 | **Approver** | Clinic Director (single approver, confirmed in kick-off) |
 | **Contributors** | Reception lead · IT lead · two senior specialists |
@@ -211,7 +211,7 @@ The clinic runs at 78% appointment-slot utilisation. Reception staff spend ~40% 
 ### T — Timelines
 
 | Milestone | Timing |
-|---|---|
+| :--- | :--- |
 | Kick-off | week 0 |
 | Brief sign-off | week 1 |
 | Scenario map | week 2 |
@@ -223,7 +223,7 @@ The clinic runs at 78% appointment-slot utilisation. Reception staff spend ~40% 
 ### A — Artifacts
 
 | Artefact |
-|---|
+| :--- |
 | Signed Design Brief |
 | Scenario Map |
 | Workflows with effort estimates |
@@ -238,7 +238,7 @@ The clinic runs at 78% appointment-slot utilisation. Reception staff spend ~40% 
 See `10_DEFENCE_PITFALLS` for the full list. This phase specifically defends against:
 
 | Pitfall | How this phase defends it |
-|---|---|
+| :--- | :--- |
 | **Vague goals** (#1) | the `Goal = Why + How + Measurable` formula |
 | **Scoping by screens** (#2) | Scope's mandatory in/out/deferred lists |
 | **Generic rationales** (#3) | Problem ↔ Outcome pairing |
@@ -249,7 +249,7 @@ See `10_DEFENCE_PITFALLS` for the full list. This phase specifically defends aga
 ## 🔁 Hand-off cues
 
 | Situation | Route to |
-|---|---|
+| :--- | :--- |
 | Brief signed off and journey-priority Problems exist | `03_SCENARIO_MAP` |
 | Approver question is unresolved | `08_STAKEHOLDER_OPERATIONS` |
 | This is a startup project and the brief feels too heavy | `09_CONTEXT_ADAPTERS` (apply brief-#1 / brief-#2 cadence) |

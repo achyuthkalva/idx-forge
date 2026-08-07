@@ -17,7 +17,7 @@ It is built as a progressive-disclosure skill: the core file routes each request
 ## What It Helps You Do
 
 | When the project feels… | IdX Forge helps you… | Result |
-|---|---|---|
+| :--- | :--- | :--- |
 | Too vague | Align the project with a BG-POSSTAL Design Brief | A signed-off source of truth |
 | Too large | Map users, experiences, scenarios, and edge cases | Complete, prioritised coverage |
 | Too tangled | Sequence workflows before deciding the UI | Clear stages, recovery paths, and effort |
@@ -41,7 +41,7 @@ Cross-cutting modules strengthen the full chassis: stakeholder operations, conte
 ## Module Status
 
 | Module | Purpose | Status |
-|---|---|---|
+| :--- | :--- | :--- |
 | `00_INDEX` | Routing, glossary, and source-of-truth rules | ✅ Live in `SKILL.md` |
 | `01_OVERVIEW` | System purpose and load-bearing principle | ✅ Live |
 | `02_DESIGN_BRIEF` | BG-POSSTAL alignment and MVP framing | ✅ Live |
@@ -82,7 +82,7 @@ cd idx-forge
 ## Command Palette
 
 | Command | Best used for |
-|---|---|
+| :--- | :--- |
 | `/idx` | Diagnose a project or question and route it to the right module |
 | `/brief` | Create or refine the BG-POSSTAL Design Brief |
 | `/scenario` | Map, prioritise, and consolidate scenarios |
@@ -105,7 +105,7 @@ cd idx-forge
 ## Package Contents
 
 | Path | Role |
-|---|---|
+| :--- | :--- |
 | [`idx-forge/SKILL.md`](./idx-forge/SKILL.md) | Router, glossary, operating contract, status, and commands |
 | [`idx-forge/agents/openai.yaml`](./idx-forge/agents/openai.yaml) | Skill interface and product metadata |
 | [`idx-forge/assets/icon.svg`](./idx-forge/assets/icon.svg) | IdX Forge skill icon |

@@ -16,7 +16,7 @@
 ## Command set
 
 | Command | What it does |
-|---|---|
+| :--- | :--- |
 | `/idx [project or question]` | **Full run.** Diagnose where the project sits, route to the owning module via the routing rules in SKILL.md, and return the full five-beat Output Contract (Verdict → Routed module → Operating instruction → Defence → Hand-off). The default when no command is given. |
 | `/brief [project]` | **Phase 1 — Align.** Enter at `02_DESIGN_BRIEF`. Build or pressure-test a Design Brief against the nine BG-POSSTAL components and their formulas — `Goal = Why + How + Measurable`, `Problem = Pain + Cause + Activity`, `Outcome = Measurable + Approach`. Name the single Approver and the MVP. |
 | `/scenario [brief or experience]` | **Phase 2 — Cover + innovate.** Enter at `03_SCENARIO_MAP`. Run the 5-step framework — Users → Experiences → Scenarios (CRUD as the coverage check) → Prioritise → Consolidate around Context-Goal-Action-Emotion. Requires a signed-off brief; if none exists, route to `/brief` first. |

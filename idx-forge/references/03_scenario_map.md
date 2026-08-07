@@ -14,7 +14,7 @@ In practice the map is your coverage insurance: it is how you can stand in front
 ## 📐 Scaffolding
 
 | Field | Detail |
-|---|---|
+| :--- | :--- |
 | 📥 Inputs | signed-off Design Brief · primary user(s) named in brief · journey-prioritised Problem list |
 | 📤 Output | prioritised + consolidated scenario list with explicit taxonomy tags and Context-Goal-Action-Emotion structure |
 | ✅ Entry criteria | brief is signed off; primary user and journey are unambiguous |
@@ -41,7 +41,7 @@ For each user, list the themed activities that user undertakes. An **Experience*
 **The ladder (this is the part people skip).** An experience sits inside a clear hierarchy — getting this ladder right is what stops you mislabelling a task as an experience:
 
 | Level | Plain meaning | Restaurant-app example |
-|---|---|---|
+| :--- | :--- | :--- |
 | 🏢 **Product / Ecosystem** | the whole system the user interacts with | the restaurant app |
 | 🎯 **Experience (the Theme)** | a big user need with one goal; *non-sequential* | "booking a table" |
 | 🧱 **Scenario (the Task)** | a specific situation / way to do it | "book a table for tonight" · "book several tables for a birthday" · "book a table needing extra privacy" |
@@ -156,7 +156,7 @@ Illustrative only — not the IdX healthcare worked example, used here because r
 ### Step 3 — Scenarios (for "Hail a ride")
 
 | Scenario | CRUD | Type |
-|---|---|---|
+| :--- | :--- | :--- |
 | Book a ride from current location to a known address | C | Main |
 | Book a ride from a saved place (Home / Work) | C | Main |
 | Book a ride for someone else (different drop-off contact) | C | Atypical |
@@ -193,7 +193,7 @@ Consolidated scenario: **"Change a ride mid-flow"**
 See `10_DEFENCE_PITFALLS` for the full list. This phase specifically defends against:
 
 | Pitfall | How this phase defends it |
-|---|---|
+| :--- | :--- |
 | **Happy-path-only coverage** (#5) | the six-tag taxonomy + CRUD coverage check |
 | **Generic patterns from reference apps** (#6) | users → experiences ordering and the consolidation move |
 | **Effort estimated by screen count** (#7) | counting consolidated scenarios, which then feed `04_WORKFLOWS` (live) for typed-screen effort estimation |
@@ -202,7 +202,7 @@ See `10_DEFENCE_PITFALLS` for the full list. This phase specifically defends aga
 ## 🔁 Hand-off cues
 
 | Situation | Route to |
-|---|---|
+| :--- | :--- |
 | Consolidated scenarios are ready | `04_WORKFLOWS` (live — sequence stages + estimate effort) |
 | Scenarios exist but feel un-prioritised | re-read brief's journey-priority Problem ordering in `02_DESIGN_BRIEF` |
 | Consolidation surfaced a new design opportunity | `05_DPs_AND_DOs` (🟡 Partially Live) |

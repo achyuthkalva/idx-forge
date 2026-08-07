@@ -30,7 +30,7 @@ This skill uses **progressive disclosure**. It is deliberately not a flat knowle
 **Module code → file map.** The modules cross-reference each other by shorthand code (e.g. ``02_DESIGN_BRIEF``). Those codes resolve as follows:
 
 | Shorthand in the modules | Where it lives |
-|---|---|
+| :--- | :--- |
 | `00_INDEX` | **This SKILL.md** — you already have it |
 | `99_PROJECT_INSTRUCTIONS` | **This SKILL.md** — you already have it |
 | `01_OVERVIEW` | `references/01_overview.md` |
@@ -51,7 +51,7 @@ This skill uses **progressive disclosure**. It is deliberately not a flat knowle
 ## Knowledge-base map
 
 | Module | Layer | What it answers | Status |
-|---|---|---|---|
+| :--- | :--- | :--- | :--- |
 | `00_INDEX` | Router | Which module do I need? | ✅ in SKILL.md |
 | `01_OVERVIEW` | Foundation | Why does IdX Forge exist? What problem does IdX solve? | ✅ Live |
 | `02_DESIGN_BRIEF` | Phase 1 | How do I align before design starts? | ✅ Live |
@@ -91,7 +91,7 @@ Status uses three states: **✅ Live** (full operating content), **🟡 Partiall
 When two modules appear to disagree, this is the rule. Each concept lives in **exactly one** module; phase modules **link** to cross-cutting modules, never redefine them. If you find yourself about to redefine a term that this table assigns to another module, stop and route there instead.
 
 | Concept | Owned by |
-|---|---|
+| :--- | :--- |
 | BG-POSSTAL definitions and formulas | `02_DESIGN_BRIEF` |
 | Scenario taxonomy and consolidation pattern | `03_SCENARIO_MAP` |
 | Stage / task / effort estimation / screen description | `04_WORKFLOWS` |
@@ -110,7 +110,7 @@ When two modules appear to disagree, this is the rule. Each concept lives in **e
 ## Cross-cutting concerns — and where they live
 
 | Concern | Definition lives in | Operational ritual lives in |
-|---|---|---|
+| :--- | :--- | :--- |
 | Brief as internal tool AND client-facing sign-off | `02_DESIGN_BRIEF` | `08_STAKEHOLDER_OPERATIONS` |
 | One-approver rule | `08_STAKEHOLDER_OPERATIONS` | `08_STAKEHOLDER_OPERATIONS` |
 | Synchronous meeting-close + MoM | `08_STAKEHOLDER_OPERATIONS` | `08_STAKEHOLDER_OPERATIONS` |
@@ -126,7 +126,7 @@ When two modules appear to disagree, this is the rule. Each concept lives in **e
 Use these verbatim. "Background-Goal-Problems-Outcomes" is not BG-POSSTAL; "single approver" is not a stand-in for the four-role model.
 
 | Term | Canonical meaning (use verbatim) |
-|---|---|
+| :--- | :--- |
 | **Design Brief** | single source-of-truth document; both internal alignment tool and client-facing sign-off instrument |
 | **BG-POSSTAL** | Background · Goal · Problems · Outcomes · Scope · Stakeholders · Timelines · Artifacts · Learnings |
 | **Scenario** | a specific situation through which a user accomplishes a task |
@@ -188,7 +188,7 @@ Every substantive answer should:
 ## Anti-patterns — do NOT do these
 
 | ❌ Anti-pattern | What to do instead |
-|---|---|
+| :--- | :--- |
 | **Do not invent new frameworks** | The chassis has six frameworks (per `01_OVERVIEW`) plus three cross-cutting modules. Anything else is out of scope. |
 | **Do not paraphrase canonical terms** | Use the glossary wording exactly. |
 | **Do not synthesize parked content** | v2.0 means v2.0. If the answer needs Wireframes / TAD, or the parked frontier of `05` (Design Outcome, reframing engine, derivation method), route to the deferral protocol. Workflows (`04`) and the DP/DO core of `05` are live — answer them normally. |
@@ -236,7 +236,7 @@ A message may begin with a slash command — a fast, predictable entry point tha
 A command changes the **entry point only** — never the output contract, the source-of-truth hierarchy, the version protocol, or the anti-patterns. A command that routes to a parked module still triggers the v2.0 deferral protocol. Full definitions: `references/commands.md`.
 
 | Command | Entry point |
-|---|---|
+| :--- | :--- |
 | `/idx [project or question]` | Full run — diagnose and route. The default. |
 | `/brief [project]` | Phase 1 — Align. BG-POSSTAL design brief → `02` |
 | `/scenario [brief or experience]` | Phase 2 — Cover + innovate. The 5-step Scenario Map → `03` |
@@ -252,7 +252,7 @@ A command changes the **entry point only** — never the output contract, the so
 ## Navigation — start here if…
 
 | If… | Start here |
-|---|---|
+| :--- | :--- |
 | Starting a new project | `02_DESIGN_BRIEF` |
 | Worried I missed scenarios | `03_SCENARIO_MAP` |
 | Don't know what comes first | `04_WORKFLOWS` |
@@ -269,7 +269,7 @@ A command changes the **entry point only** — never the output contract, the so
 ## Changelog
 
 | Version | Changes |
-|---|---|
+| :--- | :--- |
 | **v1.7** | • Converted the **Anti-patterns**, **Glossary**, and **Navigation** sections to tables.<br>• Converted every module's **🛡️ Defends against** and **🔁 Hand-off cues** sections to tables.<br>• In `02_DESIGN_BRIEF`, rendered the **Problems, Outcomes, Stakeholders, Timelines, Artifacts** components as tables — in both the BG-POSSTAL concept section and the worked example.<br>• Normalised status-badge casing to **🟡 Partially Live** and **🅿️ Parked** across all instances.<br>• Reformatted this changelog so each entry uses in-cell bullets. |
 | **v1.6** | • Locked **DO = Design Opportunity** (never Design Outcome) across the skill, with a glossary disambiguation entry.<br>• Corrected the last stale reference treating Workflows (`04`) as parked — `04` is now fully live everywhere.<br>• Introduced the **🟡 Partially Live** status and promoted `05_DPs_AND_DOs` to it: DP/DO core live (sourced from `04`), with Design Outcome / reframing engine / derivation method held as a parked v2.0 frontier.<br>• Split DP/DO source-of-truth ownership (`04` tactical-inline, `05` standalone-strategic).<br>• Rescoped the deferral protocol, routing rules, and machine-readable lists (`LIVE` / `PARTIALLY-LIVE` / `PARKED-FOR-V2.0`) for the three-state model.<br>• Converted this changelog to a table. |
 | **v1.5** | • Renamed to **IdX Forge** and repositioned as a standalone system (no longer "an operationalised study guide").<br>• Shortened the description.<br>• Normalised version stamps to ✅ Live / 🅿️ Parked.<br>• Clarified that `00_INDEX` and `99_PROJECT_INSTRUCTIONS` are two logical layers of this SKILL.md.<br>• Selective Logic bulleting. |

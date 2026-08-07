@@ -8,7 +8,7 @@ Every phase in the IdX chassis exists because a specific pitfall recurs in real-
 ## The 15 pitfalls (catalogue)
 
 | # | Pitfall | Defended by | Status |
-|---|---|---|---|
+| :--- | :--- | :--- | :--- |
 | 1 | Vague goals ("make it intuitive") | `02_DESIGN_BRIEF` — `Goal = Why + How + Measurable` | ✅ Live |
 | 2 | Scoping by screens / feature wishes | `02_DESIGN_BRIEF` — mandatory in/out/deferred Scope | ✅ Live |
 | 3 | Generic rationales ("it looks clean") | `02_DESIGN_BRIEF` (Problem↔Outcome pairing) + `08_STAKEHOLDER_OPERATIONS` (defend with framework) | ✅ Live |
@@ -50,7 +50,7 @@ This is why every phase file has a *Defends against* block — it's a back-refer
 ## 🔁 Hand-off cues
 
 | Situation | Route to |
-|---|---|
+| :--- | :--- |
 | Defending a design choice | cite the pitfall number + the defending phase file |
 | A pitfall keeps recurring across projects | the defending file's ritual is being skipped; reread that file |
 | Pitfall not in the catalogue | add it in v2.0 with a defending phase file; do not invent ad-hoc defences |
