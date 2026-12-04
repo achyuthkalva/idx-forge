@@ -5,7 +5,7 @@
 
 **Turn an ambiguous product brief into a defensible interaction-design blueprint.**
 
-`v1.7` · `Interaction Design` · `Decision-Grade Outputs` · `ChatGPT + Codex`
+`v1.5` · `Interaction Design` · `Codex`
 </div>
 
 ---
@@ -21,7 +21,7 @@ It is built as a progressive-disclosure skill: the core file routes each request
 | Too vague | Align the project with a BG-POSSTAL Design Brief | A signed-off source of truth |
 | Too large | Map users, experiences, scenarios, and edge cases | Complete, prioritised coverage |
 | Too tangled | Sequence workflows before deciding the UI | Clear stages, recovery paths, and effort |
-| Too generic | Frame Design Problems and Design Opportunities | Stronger, more deliberate concepts |
+| Too generic | Frame Design Problems and Design Opportunities within workflows | Stage-specific prompts for later design |
 | Too political | Clarify roles, decisions, and sign-off | Faster stakeholder alignment |
 | Too hard to defend | Trace choices back to risks and outcomes | Decision-grade rationale |
 
@@ -32,8 +32,7 @@ flowchart TD
     A["01 · Understand the system"] --> B["02 · Align the Design Brief"]
     B --> C["03 · Map and prioritise scenarios"]
     C --> D["04 · Sequence workflows and effort"]
-    D --> E["05 · Frame Design Problems and Opportunities"]
-    E --> F["06–07 · Test and amplify · parked for v2.0"]
+    D -.-> E["05–07 · Standalone phases parked for v2.0"]
 ```
 
 Cross-cutting modules strengthen the full chassis: stakeholder operations, context adapters, and a defence catalogue of common design pitfalls.
@@ -47,7 +46,7 @@ Cross-cutting modules strengthen the full chassis: stakeholder operations, conte
 | `02_DESIGN_BRIEF` | BG-POSSTAL alignment and MVP framing | ✅ Live |
 | `03_SCENARIO_MAP` | Coverage, prioritisation, and consolidation | ✅ Live |
 | `04_WORKFLOWS` | Sequence, errors, screen goals, and effort | ✅ Live |
-| `05_DPs_AND_DOs` | Design Problem and Design Opportunity core | 🟡 Partially Live |
+| `05_DPs_AND_DOs` | Standalone Design Problems and Design Opportunities | 🅿️ Parked for v2.0 |
 | `06_DIGITAL_WIREFRAMES` | Testable low-visual artefacts | 🅿️ Parked for v2.0 |
 | `07_TAD_LOOP` | Train · Analyze · Decide AI loop | 🅿️ Parked for v2.0 |
 | `08_STAKEHOLDER_OPERATIONS` | Roles, meetings, escalation, and sign-off | ✅ Live |
@@ -57,26 +56,25 @@ Cross-cutting modules strengthen the full chassis: stakeholder operations, conte
 
 ## Quick Start
 
-1. Download or clone this repository.
-2. Install the complete [`idx-forge/`](./idx-forge/) directory as one skill.
-3. Keep its internal paths unchanged—`SKILL.md`, `agents/`, `assets/`, and `references/` work together.
-4. Invoke `@idx-forge`, or begin with one of the commands below.
+1. Clone the `v1.5` branch using the command below.
+2. Install the complete [`idx-forge/`](./idx-forge/) folder as a Codex skill. Use a separate project or skill location if you already use a different version under the same skill name.
+3. Use `$idx-forge` in Codex. After invoking the skill, use ordinary language or start its arguments with a command from the table below.
 
 ```bash
-git clone https://github.com/achyuthkalva/idx-forge.git
-cd idx-forge
+git clone --branch v1.5 --single-branch https://github.com/achyuthkalva/idx-forge.git idx-forge-v1.5
+cd idx-forge-v1.5
 ```
 
 ### Try It
 
 ```text
-@idx-forge /brief Help me align a multi-speciality clinic dashboard project.
+Use $idx-forge to draft a BG-POSSTAL brief for a clinic dashboard.
 
-@idx-forge /scenario Pressure-test whether this signed-off brief covers the important edge cases.
+Use $idx-forge to find gaps in the Scenario Map for this signed-off brief.
 
-@idx-forge /workflow Turn this consolidated scenario into a numbered, estimable workflow.
+Use $idx-forge to sequence a workflow for this confirmed consolidated scenario.
 
-@idx-forge /defend Help me justify this interaction choice to product and engineering.
+Use $idx-forge to help me justify this interaction choice to product and engineering.
 ```
 
 ## Command Palette
@@ -111,18 +109,5 @@ cd idx-forge
 | [`idx-forge/assets/icon.svg`](./idx-forge/assets/icon.svg) | IdX Forge skill icon |
 | [`idx-forge/references/`](./idx-forge/references/) | Ten framework modules plus command definitions |
 
-## Release Integrity
-
-This repository publishes the complete installed **IdX Forge v1.7** package. The release is checked for:
-
-- valid skill frontmatter and folder structure;
-- complete module and command coverage;
-- valid agent metadata and SVG asset presence;
-- accidental credentials or private-key material;
-- file-level integrity between the installed source and the published repository.
-
----
-
-<div align="center">
-  <strong>Align the brief. Cover the scenarios. Sequence the work. Defend the decision.</strong>
-</div>
+## About this version
+This branch contains a Codex adaptation of the Notion material for IdX Forge v1.5. It retains the three human checkpoints in the Notion operating instructions and uses the repository's published reference modules for supporting material. Workflows (`04`) are live, including inline DPs, DOs, and RQs. The standalone phases (`05`–`07`) are deferred. The [main branch](https://github.com/achyuthkalva/idx-forge/tree/main) carries v1.7.

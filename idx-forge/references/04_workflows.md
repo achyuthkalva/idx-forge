@@ -20,7 +20,7 @@ The restaurant analogy below makes the core mindset concrete: there is no single
 | :--- | :--- |
 | 📥 Inputs | a prioritised + consolidated scenario from `03_SCENARIO_MAP` · the brief's User/Business goals from `02_DESIGN_BRIEF` |
 | 📤 Output | a staged workflow with User + Business goals, numbered screens/stages, CTA connections, screen goals + descriptions, error states, a pros/cons critique, an effort-metrics snapshot, and embedded DPs / DOs / RQs |
-| ✅ Entry criteria | at least one consolidated scenario exists and is prioritised |
+| ✅ Entry criteria | at least one consolidated scenario is prioritised and confirmed for workflow design |
 | 🔁 Exit criteria | every stage has a goal + description · every connection starts from a CTA · every error has a recovery path · effort is counted · the critique is scenario-specific |
 | ⏱️ When | after scenario consolidation, before any UI / visual design |
 | 👍 Do | map function not form · number screens strictly · start arrows from CTAs · describe what the user *does* · count effort in screens/hours · critique against this exact scenario |
@@ -64,7 +64,7 @@ Evaluate the flow by writing its pros and cons.
 - **The rule:** critiques must be **hyper-specific to this scenario** — never generic. Avoid *"this isn't intuitive."* Ask instead: are there functional loopholes? Will the user hit a problem in *this* flow? Is this the most efficient path for *this* defined scenario?
 
 ## ❓ Embedded strategic questions — DPs · DOs · RQs
-A gold-standard workflow embeds three kinds of question **directly beneath the relevant stage**, to feed later UI ideation. (The standalone DPs & DOs phase, `05`, is now **partially live** — its DP/DO core is sourced from here; Design Outcome and reframing remain its parked v2.0 frontier.)
+A gold-standard workflow embeds three kinds of question **directly beneath the relevant stage**, to feed later UI ideation. The standalone DPs & DOs phase (`05`) is parked for v2.0. The questions below are part of live workflow design.
 
 | Tag | Name | Shape | Example |
 | :--- | :--- | :--- | :--- |
@@ -125,5 +125,5 @@ See `10_DEFENCE_PITFALLS` for the full list. This phase specifically defends aga
 | :--- | :--- |
 | Workflow built and effort counted | UI / visual design (out of this chassis's scope) |
 | Workflow keeps changing shape | the consolidated scenario was unstable; return to `03_SCENARIO_MAP` |
-| Critique exposed a reframing opportunity | `05_DPs_AND_DOs` (🟡 Partially Live; DP/DO core captured inline here, reframing engine parked for v2.0) |
+| Critique exposed a reframing opportunity | Capture the DP or DO inline here. The standalone `05_DPs_AND_DOs` phase is parked for v2.0. |
 | Need to defend a workflow decision | `10_DEFENCE_PITFALLS` |

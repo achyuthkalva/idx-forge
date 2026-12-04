@@ -31,9 +31,9 @@ On a real project the brief earns its place by doing six jobs:
 | Field | Detail |
 | :--- | :--- |
 | 📥 Inputs | project request · stakeholder list · known constraints · prior research (if any) |
-| 📤 Output | signed-off Design Brief covering all nine BG-POSSTAL components |
-| ✅ Entry criteria | a project is requested *and* you can name the approver |
-| 🔁 Exit criteria | the approver has signed off the brief (synchronously confirmed on the call, then captured in MoM) |
+| 📤 Output | signed-off Design Brief covering the nine BG-POSSTAL components, or the signed brief-#1 with explicit deferrals in Startup mode (see `09_CONTEXT_ADAPTERS`) |
+| ✅ Entry criteria | a project is requested. Mark the Approver as unresolved in the draft if the role is still open. |
+| 🔁 Exit criteria | exactly one named Approver signs off on the brief. Confirm it in the meeting and record it in the minutes (MoM), per `08_STAKEHOLDER_OPERATIONS`. |
 | ⏱️ Duration band | ~3 days for a 3-month project · ~1 month for a 2-year project · within a day for a startup brief-#1 (see `09_CONTEXT_ADAPTERS`) |
 | 👍 Do | ground every problem in pain + cause + activity · pair every outcome with a measurable · name the primary user explicitly · close synchronously |
 | 👎 Don't | start with solutions · list feature wishes as goals · skip the approver question · treat the brief as internal-only |

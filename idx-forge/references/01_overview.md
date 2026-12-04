@@ -27,7 +27,7 @@ Each framework gets exactly one file. Each file produces exactly one named artef
 | 1 | Align | Design Brief (BG-POSSTAL) | Signed-off brief | `02` | ✅ Live |
 | 2 | Cover + innovate | Scenario Map | Prioritised + consolidated scenario list | `03` | ✅ Live |
 | 3 | Sequence + estimate | Workflows | Staged flow with effort estimates and screen descriptions | `04` | ✅ Live |
-| 4 | Empathise + innovate | DPs & DOs | Design Problems (HMW) + Design Opportunities (What If); Design Outcome parked | `05` | 🟡 Partial |
+| 4 | Empathise + innovate | DPs & DOs | Reframed Design Problems and Design Opportunities | `05` | 🅿️ v2.0 |
 | 5 | Make testable | Digital Wireframes | Testable, low-visual artefacts | `06` | 🅿️ v2.0 |
 | 6 | Accelerate with AI | TAD | AI-augmented decisions backed by data | `07` | 🅿️ v2.0 |
 
@@ -57,5 +57,5 @@ Every design choice must be translatable into a business outcome (users · reven
 | Situation | Route to |
 | :--- | :--- |
 | Starting a new project | `02_DESIGN_BRIEF` |
-| Already have a brief | `03_SCENARIO_MAP` |
+| Have a signed-off brief | `03_SCENARIO_MAP` |
 | Need to understand which pitfalls each phase defends | `10_DEFENCE_PITFALLS` |

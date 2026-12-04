@@ -203,7 +203,7 @@ See `10_DEFENCE_PITFALLS` for the full list. This phase specifically defends aga
 
 | Situation | Route to |
 | :--- | :--- |
-| Consolidated scenarios are ready | `04_WORKFLOWS` (live — sequence stages + estimate effort) |
+| Prioritised and consolidated scenarios are confirmed for workflow design | `04_WORKFLOWS` (live — sequence stages + estimate effort) |
 | Scenarios exist but feel un-prioritised | re-read brief's journey-priority Problem ordering in `02_DESIGN_BRIEF` |
-| Consolidation surfaced a new design opportunity | `05_DPs_AND_DOs` (🟡 Partially Live) |
+| Consolidation surfaced a new design opportunity | Capture it beside the relevant workflow stage in `04_WORKFLOWS` once the cut line is confirmed. The standalone `05_DPs_AND_DOs` phase is parked. |
 | Need to defend why an Edge case is in scope | `10_DEFENCE_PITFALLS` |

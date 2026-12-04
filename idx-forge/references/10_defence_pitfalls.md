@@ -29,7 +29,7 @@ Every phase in the IdX chassis exists because a specific pitfall recurs in real-
 These pitfalls are catalogued here but their primary defence lands in a v2.0 module. Live modules provide partial upstream defence.
 
 - **Vague low-fi wireframes ("boxes with lorem ipsum")** — primary defence in `06_DIGITAL_WIREFRAMES` (🅿️ v2.0). Current partial defence: clear brief and consolidated scenarios make the wireframe's job specific.
-- **Designs that satisfy but don't delight** — primary defence in `05_DPs_AND_DOs` (🟡 Partially Live — the DP/DO core defends now; the Design Outcome dimension lands in v2.0). Reinforced by Emotion in Context-Goal-Action-Emotion (`03_SCENARIO_MAP`) and DPs/DOs/RQs captured inline in `04_WORKFLOWS`.
+- **Designs that satisfy but don't delight** — use Emotion in Context-Goal-Action-Emotion (`03_SCENARIO_MAP`) and stage-level DPs, DOs, and RQs (`04_WORKFLOWS`). The standalone `05_DPs_AND_DOs` phase is parked for v2.0.
 - **AI used as a shortcut instead of a catalyst** — primary defence in `07_TAD_LOOP` (🅿️ v2.0). Current partial defence: load-bearing principle in `01_OVERVIEW` (design → business outcome translation requires real data).
 - **Static screens presented in place of interaction models** — primary defence in `06_DIGITAL_WIREFRAMES` (🅿️ v2.0). Current partial defence: `04_WORKFLOWS` maps function-first and connects stages via CTAs (the interaction model precedes the picture), plus scenario walkthrough in stakeholder presentations (`08_STAKEHOLDER_OPERATIONS`).
 
